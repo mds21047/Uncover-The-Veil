@@ -1,0 +1,99 @@
+/*
+  Use the following to include this css file
+  <link rel="stylesheet" href="styles1.css" />
+*/
+body {
+      font-family: Montserrat;
+     margin: 0;   
+    padding: 0;
+    background-color:#f6f6f6;
+  }
+header {
+  background-color: black;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+}
+
+.Logo {
+  width: 110px;
+  height: 110px;
+  margin-right: 15px;
+}
+
+.title {
+  color: white;
+  margin: 0;
+}
+
+.navbar {
+  margin-top: 10px;
+  align-items: center;
+  position: center;
+}
+
+  .navbar ul{
+    display: flex;
+    list-style-type: none;
+    overflow: hidden;
+    justify-content: center;
+  }
+  .navbar a{
+    padding: 20px 30px;
+    color: White;
+    text-decoration: none;
+    display: block;
+  }
+  .navbar a:hover{
+    background-color: #C62828;
+    color: White;
+    border-radius: 8px;
+  }
+  .navbar li{
+    float: left;
+  }
+  .Introduction {
+    text-align: center;
+    margin: 30px;
+  }
+  .Sntroduction {
+    text-align: center;
+  }
+  
+  .main {
+    margin: 20px;
+    padding-top: 05px;
+  }
+  .info {
+    padding-left: 40px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+  }
+  .titles {
+    padding-left: 20px;
+  }
+  .MP {
+    padding-left: 60px;
+  }
+  .footer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-item {
+    margin: 3px;
+    color: white;
+  }
+  .PFP {
+    float: left;
+    height: 100px;
+    width: 100px;
+    margin: 15px;
+  }
+  .container {
+    overflow: auto;
+  }
